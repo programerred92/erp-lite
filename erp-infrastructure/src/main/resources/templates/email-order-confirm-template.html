@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmación de orden de compra</title>
+</head>
+
+<body style="
+    margin: 0;
+    padding: 0;
+    background-color: #F4F6FA;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263B73;
+">
+
+<table width="100%" cellpadding="0" cellspacing="0"
+       border="0" style="background-color: #F4F6FA; padding: 35px 10px;">
+
+    <tr>
+        <td align="center">
+
+            <!-- Main container -->
+            <table width="600" cellpadding="0" cellspacing="0"
+                   border="0" style="
+                max-width: 600px;
+                width: 100%;
+                background-color: #FFFFFF;
+                border-radius: 12px;
+                overflow: hidden;
+            ">
+
+                <!-- Header -->
+                <tr>
+                    <td align="center" style="
+                        background-color: #4169E1;
+                        padding: 35px 25px;
+                    ">
+                        <h1 style="
+                            margin: 0;
+                            color: #FFFFFF;
+                            font-size: 26px;
+                            font-weight: bold;
+                        ">
+                            ¡Orden confirmada!
+                        </h1>
+
+                        <p style="
+                            margin: 12px 0 0;
+                            color: #EAF0FF;
+                            font-size: 15px;
+                        ">
+                            Tu compra ha sido registrada exitosamente.
+                        </p>
+                    </td>
+                </tr>
+
+                <!-- Content -->
+                <tr>
+                    <td style="padding: 35px 35px 20px;">
+
+                        <p style="font-size: 16px; margin-top: 0;">
+                            Hola <strong>{{customerName}}</strong>,
+                        </p>
+
+                        <p style="
+                            font-size: 14px;
+                            line-height: 1.7;
+                            color: #5D6985;
+                        ">
+                            ¡Gracias por confiar en nosotros!
+                            Hemos recibido tu orden de compra y queremos
+                            confirmarte que se ha procesado correctamente.
+                        </p>
+
+                        <p style="
+                            font-size: 14px;
+                            line-height: 1.7;
+                            color: #5D6985;
+                        ">
+                            A continuación, encontrarás el resumen de tu
+                            compra para que puedas consultar los detalles
+                            de tu pedido cuando lo necesites.
+                        </p>
+
+                        <!-- Order information -->
+                        <table width="100%" cellpadding="0" cellspacing="0"
+                               border="0" style="
+                            background-color: #EAF0FF;
+                            border-radius: 8px;
+                            margin-top: 25px;
+                        ">
+
+                            <tr>
+                                <td style="padding: 20px;">
+
+                                    <p style="
+                                        margin: 0 0 18px;
+                                        font-size: 12px;
+                                        color: #4169E1;
+                                        font-weight: bold;
+                                        text-transform: uppercase;
+                                        letter-spacing: 1px;
+                                    ">
+                                        Resumen de tu orden
+                                    </p>
+
+                                    <table width="100%" cellpadding="0"
+                                           cellspacing="0" border="0">
+
+                                        <tr>
+                                            <td style="padding: 8px 0;
+                                                font-size: 13px;
+                                                color: #5D6985;">
+                                                Número de orden
+                                            </td>
+                                            <td align="right" style="
+                                                padding: 8px 0;
+                                                font-size: 13px;
+                                                font-weight: bold;
+                                                color: #263B73;">
+                                                #{{orderNumber}}
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td style="padding: 8px 0;
+                                                font-size: 13px;
+                                                color: #5D6985;">
+                                                Identificador
+                                            </td>
+                                            <td align="right" style="
+                                                padding: 8px 0;
+                                                font-size: 13px;
+                                                font-weight: bold;
+                                                color: #263B73;">
+                                                {{orderId}}
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td style="padding: 8px 0;
+                                                font-size: 13px;
+                                                color: #5D6985;">
+                                                Fecha de compra
+                                            </td>
+                                            <td align="right" style="
+                                                padding: 8px 0;
+                                                font-size: 13px;
+                                                font-weight: bold;
+                                                color: #263B73;">
+                                                {{orderDate}}
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td style="padding: 8px 0;
+                                                font-size: 13px;
+                                                color: #5D6985;">
+                                                Cantidad de artículos
+                                            </td>
+                                            <td align="right" style="
+                                                padding: 8px 0;
+                                                font-size: 13px;
+                                                font-weight: bold;
+                                                color: #263B73;">
+                                                {{itemsCount}}
+                                            </td>
+                                        </tr>
+
+                                    </table>
+
+                                    <!-- Total -->
+                                    <table width="100%" cellpadding="0"
+                                           cellspacing="0" border="0"
+                                           style="
+                                        margin-top: 15px;
+                                        border-top: 1px solid #CCD8FA;
+                                    ">
+                                        <tr>
+                                            <td style="
+                                                padding-top: 18px;
+                                                font-size: 15px;
+                                                font-weight: bold;
+                                                color: #263B73;
+                                            ">
+                                                Total de la compra
+                                            </td>
+
+                                            <td align="right" style="
+                                                padding-top: 18px;
+                                                font-size: 21px;
+                                                font-weight: bold;
+                                                color: #4169E1;
+                                            ">
+                                                {{currency}} {{totalAmount}}
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                </td>
+                            </tr>
+                        </table>
+
+                        <!-- Additional information -->
+                        <p style="
+                            margin-top: 25px;
+                            font-size: 14px;
+                            line-height: 1.7;
+                            color: #5D6985;
+                        ">
+                            Te recomendamos conservar este correo como
+                            comprobante de confirmación de tu compra.
+                            Si tienes alguna pregunta o necesitas ayuda,
+                            nuestro equipo estará encantado de atenderte.
+                        </p>
+
+                        <p style="
+                            margin-top: 25px;
+                            font-size: 14px;
+                            line-height: 1.6;
+                            color: #263B73;
+                        ">
+                            ¡Gracias por elegirnos!
+                            <br>
+                            <strong>El equipo de {{companyName}}</strong>
+                        </p>
+
+                    </td>
+                </tr>
+
+                <!-- Footer -->
+                <tr>
+                    <td align="center" style="
+                        background-color: #F4F6FA;
+                        padding: 22px 25px;
+                    ">
+                        <p style="
+                            margin: 0;
+                            font-size: 11px;
+                            line-height: 1.6;
+                            color: #8993A8;
+                        ">
+                            Este es un mensaje automático. Por favor,
+                            no respondas directamente a este correo.
+                        </p>
+
+                        <p style="
+                            margin: 10px 0 0;
+                            font-size: 11px;
+                            color: #8993A8;
+                        ">
+                            © {{currentYear}} {{companyName}}.
+                            Todos los derechos reservados.
+                        </p>
+                    </td>
+                </tr>
+
+            </table>
+
+        </td>
+    </tr>
+
+</table>
+
+</body>
+</html>

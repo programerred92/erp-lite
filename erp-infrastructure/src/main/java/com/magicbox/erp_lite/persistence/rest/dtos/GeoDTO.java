@@ -1,4 +1,4 @@
-package com.magicbox.erp_lite.rest.dtos;
+package com.magicbox.erp_lite.persistence.rest.dtos;
 
 public record GeoDTO(
         String lat,

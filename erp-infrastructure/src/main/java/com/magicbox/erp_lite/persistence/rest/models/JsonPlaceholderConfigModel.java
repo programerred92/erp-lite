@@ -1,4 +1,4 @@
-package com.magicbox.erp_lite.rest.models;
+package com.magicbox.erp_lite.persistence.rest.models;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Positive;
