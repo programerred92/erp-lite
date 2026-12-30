@@ -1,10 +1,10 @@
-package com.magicbox.erp_lite.rest.adapters;
+package com.magicbox.erp_lite.persistence.rest.adapters;
 
 import com.magicbox.erp_lite.domain.customer.CustomerInfo;
-import com.magicbox.erp_lite.domain.customer.CustomerProviderService;
-import com.magicbox.erp_lite.rest.mappers.CustomerMapper;
-import com.magicbox.erp_lite.rest.dtos.UserDTO;
-import com.magicbox.erp_lite.rest.models.JsonPlaceholderConfigModel;
+import com.magicbox.erp_lite.domain.ports.CustomerProviderService;
+import com.magicbox.erp_lite.persistence.rest.mappers.CustomerMapper;
+import com.magicbox.erp_lite.persistence.rest.dtos.UserDTO;
+import com.magicbox.erp_lite.persistence.rest.models.JsonPlaceholderConfigModel;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.http.HttpStatusCode;

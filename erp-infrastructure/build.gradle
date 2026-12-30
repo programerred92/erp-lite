@@ -28,6 +28,10 @@ dependencies {
 
 	//AWS
 	api "software.amazon.awssdk:s3:2.55.12"
+
+	// mail and html
+	api "org.springframework.boot:spring-boot-starter-mail"
+	api "org.springframework.boot:spring-boot-starter-thymeleaf"
 }
 
 tasks.withType(JavaCompile) {

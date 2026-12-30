@@ -1,6 +1,6 @@
-package com.magicbox.erp_lite.rest.configs;
+package com.magicbox.erp_lite.persistence.rest.configs;
 
-import com.magicbox.erp_lite.rest.models.JsonPlaceholderConfigModel;
+import com.magicbox.erp_lite.persistence.rest.models.JsonPlaceholderConfigModel;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;

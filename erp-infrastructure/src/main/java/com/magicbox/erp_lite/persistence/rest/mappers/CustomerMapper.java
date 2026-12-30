@@ -1,8 +1,8 @@
-package com.magicbox.erp_lite.rest.mappers;
+package com.magicbox.erp_lite.persistence.rest.mappers;
 
 import com.magicbox.erp_lite.domain.customer.CustomerInfo;
-import com.magicbox.erp_lite.rest.dtos.AddressDTO;
-import com.magicbox.erp_lite.rest.dtos.UserDTO;
+import com.magicbox.erp_lite.persistence.rest.dtos.AddressDTO;
+import com.magicbox.erp_lite.persistence.rest.dtos.UserDTO;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 import org.mapstruct.Named;
